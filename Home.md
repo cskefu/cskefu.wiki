@@ -77,3 +77,10 @@ Welcome to the cosin wiki!
 
 [快速开始](https://github.com/chatopera/cosin/wiki/%E8%AF%AD%E9%9F%B3%E6%B8%A0%E9%81%93)
 
+
+# 联系我们
+
+<p align="center">
+  <b>春松客服QQ交流群：185659917， <a href="https://jq.qq.com/?_wv=1027&k=5I1cJLP" target="_blank">点击链接加入群聊</a></b><br>
+  <img src="https://user-images.githubusercontent.com/3538629/44917177-432d9700-ad6a-11e8-9420-46b0281073e6.png" width="200">
+</p>
