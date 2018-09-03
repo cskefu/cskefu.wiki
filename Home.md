@@ -56,7 +56,21 @@ Welcome to the cosin wiki!
 
 聊天服务：智能问答引擎，语音识别服务和非结构化的文本数据分析服务。
 
+## 部署
 
+参考文档 []()
 
+## 开发
 
+### 春松客服
+
+[源代码](https://github.com/chatopera/cosin/tree/develop/contact-center)
+
+[快速开始](https://github.com/chatopera/cosin/wiki/%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D)
+
+### 语音渠道
+
+[源代码](https://github.com/chatopera/cosin/tree/develop/cc-switch)
+
+[快速开始](https://github.com/chatopera/cosin/wiki/%E8%AF%AD%E9%9F%B3%E6%B8%A0%E9%81%93)
 
