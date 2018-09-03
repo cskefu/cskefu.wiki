@@ -8,7 +8,8 @@ Welcome to the cosin wiki!
 # 智能客服系统
 利用机器学习和大数据帮助中小型企业快速落地智能问答系统。
 
-![image](https://user-images.githubusercontent.com/3538629/44971565-a9900080-af88-11e8-85d2-3255f6595283.png)
+![image](https://user-images.githubusercontent.com/3538629/44972538-15c03380-af8c-11e8-8d58-f2b63fd3f39e.png)
+
 
 系统的核心服务包括：
 
