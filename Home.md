@@ -58,7 +58,7 @@ Welcome to the cosin wiki!
 
 ## 部署
 
-参考文档 []()
+参考文档 [部署](https://github.com/chatopera/cosin/wiki/%E9%83%A8%E7%BD%B2)
 
 ## 开发
 
