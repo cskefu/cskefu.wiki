@@ -1,9 +1,12 @@
 春松客服文档
 
-[![chatoper banner][co-banner-image]][co-url]
+# 联系我们
 
-[co-banner-image]: https://user-images.githubusercontent.com/3538629/42383104-da925942-8168-11e8-8195-868d5fcec170.png
-[co-url]: https://www.chatopera.com
+<p align="center">
+  <b>春松客服QQ交流群：185659917， <a href="https://jq.qq.com/?_wv=1027&k=5I1cJLP" target="_blank">点击链接加入群聊</a></b><br>
+  <img src="https://user-images.githubusercontent.com/3538629/44917177-432d9700-ad6a-11e8-9420-46b0281073e6.png" width="200">
+</p>
+
 
 # 智能客服系统
 利用机器学习和大数据帮助中小型企业快速落地智能问答系统。
@@ -69,9 +72,7 @@
 
 参考文档 [部署](https://github.com/chatopera/cosin/wiki/%E9%83%A8%E7%BD%B2)
 
-# 联系我们
+[![chatoper banner][co-banner-image]][co-url]
 
-<p align="center">
-  <b>春松客服QQ交流群：185659917， <a href="https://jq.qq.com/?_wv=1027&k=5I1cJLP" target="_blank">点击链接加入群聊</a></b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/44917177-432d9700-ad6a-11e8-9420-46b0281073e6.png" width="200">
-</p>
+[co-banner-image]: https://user-images.githubusercontent.com/3538629/42383104-da925942-8168-11e8-8195-868d5fcec170.png
+[co-url]: https://www.chatopera.com
