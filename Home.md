@@ -17,9 +17,16 @@
 
 **建立访客和客服人员的连接、管理部门、用户账号、语音渠道和呼叫中心服务等。**
 
-* 语音渠道服务
+[源代码](https://github.com/chatopera/cosin/tree/develop/contact-center) [快速开始](https://github.com/chatopera/cosin/wiki/%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%EF%BC%9A%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83)
+
+
+
+### 语音渠道
 
 **管理坐席电话的呼入和呼出，是和语音网关相连的软交换服务。**
+
+[源代码](https://github.com/chatopera/cosin/tree/develop/cc-switch) [快速开始](https://github.com/chatopera/cosin/wiki/%E8%AF%AD%E9%9F%B3%E6%B8%A0%E9%81%93)
+
 
 # 角色设定
 
@@ -63,21 +70,6 @@
 ## 部署
 
 参考文档 [部署](https://github.com/chatopera/cosin/wiki/%E9%83%A8%E7%BD%B2)
-
-## 开发
-
-### 春松客服
-
-[源代码](https://github.com/chatopera/cosin/tree/develop/contact-center)
-
-[快速开始](https://github.com/chatopera/cosin/wiki/%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%EF%BC%9A%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83)
-
-### 语音渠道
-
-[源代码](https://github.com/chatopera/cosin/tree/develop/cc-switch)
-
-[快速开始](https://github.com/chatopera/cosin/wiki/%E8%AF%AD%E9%9F%B3%E6%B8%A0%E9%81%93)
-
 
 # 联系我们
 
