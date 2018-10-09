@@ -4,7 +4,7 @@
 
 [语音渠道开发文档](https://github.com/chatopera/cosin/wiki/%E8%AF%AD%E9%9F%B3%E6%B8%A0%E9%81%93)
 
-[服务器部署](https://github.com/chatopera/cosin/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2)
+[春松客服部署方案](https://github.com/chatopera/cosin/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2)
 
 [访客端测试](https://github.com/chatopera/cosin/wiki/%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%E8%AE%BF%E5%AE%A2%E7%AB%AF%E6%BC%94%E7%A4%BA)
 
