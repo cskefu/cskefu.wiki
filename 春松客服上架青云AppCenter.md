@@ -125,7 +125,7 @@
 
 <p align="center">
   <b>创建负载均衡器</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46785060-2ae66a00-cd63-11e8-986f-b29321c46b05.png" width="800">
+  <img src="https://user-images.githubusercontent.com/3538629/46785060-2ae66a00-cd63-11e8-986f-b29321c46b05.png" width="500">
 </p>
 
 
@@ -144,7 +144,7 @@
 
 <p align="center">
   <b>负载均衡器</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46785891-c1b42600-cd65-11e8-916e-635b4024cc7e.png" width="800">
+  <img src="https://user-images.githubusercontent.com/3538629/46785891-c1b42600-cd65-11e8-916e-635b4024cc7e.png" width="600">
 </p>
 
 
@@ -163,7 +163,7 @@
 
 <p align="center">
   <b>监听器</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46788015-c8de3280-cd6b-11e8-87a9-9bc214f3cf4a.png" width="800">
+  <img src="https://user-images.githubusercontent.com/3538629/46788015-c8de3280-cd6b-11e8-87a9-9bc214f3cf4a.png" width="600">
 </p>
 
 
@@ -190,7 +190,7 @@
 
 <p align="center">
   <b>立即部署</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46786902-dd6cfb80-cd68-11e8-9476-4af1649e688f.png" width="800">
+  <img src="https://user-images.githubusercontent.com/3538629/46786902-dd6cfb80-cd68-11e8-9476-4af1649e688f.png" width="600">
 </p>
 
 
@@ -221,7 +221,7 @@
 
 <p align="center">
   <b>Redis应用</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46788098-0ba00a80-cd6c-11e8-9cf1-6a6bf5bf2b2e.png" width="800">
+  <img src="https://user-images.githubusercontent.com/3538629/46788098-0ba00a80-cd6c-11e8-9cf1-6a6bf5bf2b2e.png" width="600">
 </p>
 
 
@@ -229,7 +229,7 @@
 
 <p align="center">
   <b>运维管理</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46788231-443fe400-cd6c-11e8-8f99-44c7d98e2d7a.png" width="800">
+  <img src="https://user-images.githubusercontent.com/3538629/46788231-443fe400-cd6c-11e8-8f99-44c7d98e2d7a.png" width="600">
 </p>
 
 
@@ -277,7 +277,7 @@
 点击“立即部署”，进入部署页面。
 <p align="center">
   <b>立即部署</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46788931-d8f71180-cd6d-11e8-8ada-93188df0cabb.png" width="800">
+  <img src="https://user-images.githubusercontent.com/3538629/46788931-d8f71180-cd6d-11e8-8ada-93188df0cabb.png" width="600">
 </p>
 
 部署页面有很多选项，主要项目如下：
@@ -350,7 +350,7 @@ VPC网络为私有网络，借助青云提供的VPN文档，用户可以安装VP
 
 <p align="center">
   <b>扩容集群</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46791849-9127b880-cd74-11e8-8051-e95a118c0491.png" width="800">
+  <img src="https://user-images.githubusercontent.com/3538629/46791849-9127b880-cd74-11e8-8051-e95a118c0491.png" width="500">
 </p>
 
 
