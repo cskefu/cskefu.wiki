@@ -378,11 +378,15 @@ VPC网络为私有网络，借助青云提供的VPN文档，用户可以安装VP
 
 
 然后在**QingCloud MySQL Plus**和**Redis Standalone on QingCloud**的应用中，也创建备份。
-**春松客服**, **QingCloud MySQL Plus**和**Redis Standalone on QingCloud**都备份后，得到相应的三个**备份链ID**，这三个ID为一组，代表了服务在同一个时刻的全状态，IT管理员需要将这组ID记录下来。
+**春松客服**, **QingCloud MySQL Plus**和**Redis Standalone on QingCloud**都备份后，得到相应的三个**备份链ID**，这三个ID为一组，代表了服务在同一个时刻的全状态，**IT管理员需要将这组备份链ID记录下来**。
 
 ### 恢复备份
 
-首先，决定恢复哪一组备份链ID，然后按照**QingCloud MySQL Plus** - **Redis Standalone on QingCloud** - **春松客服**的顺序恢复备份。
+首先，决定恢复哪一组备份链ID，然后按照
+
+**QingCloud MySQL Plus** -> **Redis Standalone on QingCloud** -> **春松客服**
+
+的顺序恢复备份。
 
 <p align="center">
   <b>恢复备份</b><br>
