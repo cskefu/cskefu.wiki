@@ -43,7 +43,7 @@
 ![image](https://user-images.githubusercontent.com/3538629/46783676-c1179180-cd5d-11e8-8383-59a6c71034fe.png)
 
 
-| 概念 | 描述 | 详细介绍 |
+| 概念 | 描述 | 详情 |
 | --- | --- | --- | 
 | VPC网络 | 专属私有网络 | [链接](https://www.qingcloud.com/products/vpc/) | 
 | 公网IP | 弹性的公网IP| [链接](https://www.qingcloud.com/products/eip/) | 
