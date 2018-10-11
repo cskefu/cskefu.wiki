@@ -43,17 +43,17 @@
 ![image](https://user-images.githubusercontent.com/3538629/46783676-c1179180-cd5d-11e8-8383-59a6c71034fe.png)
 
 
-| 概念 | 描述 | 详情 |
+| 概念 | 详情 | 描述 | 
 | --- | --- | --- | 
-| VPC网络 | 专属私有网络 | [链接](https://www.qingcloud.com/products/vpc/) | 
-| 公网IP | 弹性的公网IP| [链接](https://www.qingcloud.com/products/eip/) | 
-| 负载均衡器 | 即Load balancer，将网络请求分发到多个主机上 | [链接](https://www.qingcloud.com/products/loadbalancer/) | 
-| Tomcat | 春松客服基于J2EE架构开发，运行春松客服业务功能的计算节点，是通过部署 **春松客服 on QingCloud**提供的 | [链接](http://tomcat.apache.org/) | 
-| ElasticSearch | 运行春松客服业务功能的数据检索服务，是通过部署 **春松客服 on QingCloud**提供的 | [链接](https://www.elastic.co/cn/) |
-| QingCloud MySQL Plus | 青云AppCenter应用，金融级强一致性、主从秒级切换、双引擎支持的 MySQL 集群 | [链接](https://docs.qingcloud.com/product/database_cache/app_mysql_plus/) |
-| Redis Standalone on QingCloud | 青云AppCenter应用，Redis 数据库，基于内存的高效键值存储数据库 | [链接](https://appcenter.qingcloud.com/apps/app-zydumbxo/Redis%20Standalone%20on%20QingCloud) |
-| 各种客户端 | 网站，微信，小程序，APP等。春松客服提供Web网页客户端和基于WebSocket的API满足客服接入，同时支持SIP协议的电话接入。| x | 动态伸缩 | 调整计算/存储节点的规模 | x |
-| 备份/恢复 | 在不停机情况下快速备份数据。或从指定备份恢复服务 | x |
+| VPC网络 | [链接](https://www.qingcloud.com/products/vpc/) |  专属私有网络 | 
+| 公网IP | [链接](https://www.qingcloud.com/products/eip/) |  弹性的公网IP|
+| 负载均衡器 |  [链接](https://www.qingcloud.com/products/loadbalancer/) |即Load balancer，将网络请求分发到多个主机上 | 
+| Tomcat |  [链接](http://tomcat.apache.org/) | 春松客服基于J2EE架构开发，运行春松客服业务功能的计算节点，是通过部署 **春松客服 on QingCloud**提供的 |
+| ElasticSearch | [链接](https://www.elastic.co/cn/) | 运行春松客服业务功能的数据检索服务，是通过部署 **春松客服 on QingCloud**提供的 | 
+| QingCloud MySQL Plus | [链接](https://docs.qingcloud.com/product/database_cache/app_mysql_plus/) | 青云AppCenter应用，金融级强一致性、主从秒级切换、双引擎支持的 MySQL 集群 | 
+| Redis Standalone on QingCloud | [链接](https://appcenter.qingcloud.com/apps/app-zydumbxo/Redis%20Standalone%20on%20QingCloud) | 青云AppCenter应用，Redis 数据库，基于内存的高效键值存储数据库 | 
+| 各种客户端 | 网站，微信，小程序，APP等。春松客服提供Web网页客户端和基于WebSocket的API满足客服接入，同时支持SIP协议的电话接入。| x | 动态伸缩 | x | 调整计算/存储节点的规模 | 
+| 备份/恢复 |  x | 在不停机情况下快速备份数据。或从指定备份恢复服务 |
 
 ### 创建**春松客服 on QingCloud**的一般步骤
 
