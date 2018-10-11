@@ -407,7 +407,16 @@ VPC网络为私有网络，借助青云提供的VPN文档，用户可以安装VP
 
 [官网文档](https://docs.chatopera.com/omni-channel-customer-support-system.html)
 
+至此，本教程完结。
+
 # 开源项目地址
 春松客服是开源的项目，由Chatopera DevOps 团队维护，可以从项目地址获得更多关于定制开发，增值服务的介绍。
 
 [GitHub链接](https://github.com/chatopera/cosin)
+
+# 获得支持
+
+<p align="center">
+  <b>春松客服QQ交流群：185659917， <a href="https://jq.qq.com/?_wv=1027&k=5I1cJLP" target="_blank">点击链接加入群聊</a></b><br>
+  <img src="https://user-images.githubusercontent.com/3538629/44917177-432d9700-ad6a-11e8-9420-46b0281073e6.png" width="200">
+</p>
