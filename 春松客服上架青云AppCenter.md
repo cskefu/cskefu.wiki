@@ -228,7 +228,7 @@
 点击“立即部署”，进入部署页面。
 
 <p align="center">
-  <b>运维管理</b><br>
+  <b>立即部署</b><br>
   <img src="https://user-images.githubusercontent.com/3538629/46788231-443fe400-cd6c-11e8-8f99-44c7d98e2d7a.png" width="600">
 </p>
 
