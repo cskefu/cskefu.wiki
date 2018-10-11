@@ -108,7 +108,10 @@
 | 会话保持 | 启用 |
 | 植入Cookie | *空* |
 
-其它选项保持默认，点击**提交**，然后自动进入到该监听器的详情。
+其它选项保持默认，点击**提交**，然后自动进入到该监听器的详情，此时该监听器并没有作用，需要点击“应用修改”完成更新。
+
+![image](https://user-images.githubusercontent.com/3538629/46788015-c8de3280-cd6b-11e8-87a9-9bc214f3cf4a.png)
+
 经过上述步骤，创建了一个VPC网络【cosin-app-dev】；一个负载均衡器【LB1】；一个监听器【cskefu】。在部署**春松客服**应用时，将用到这些资源。
 
 ### 创建MySQL Plus for QingCloud
@@ -144,6 +147,36 @@
 该服务部署过程大约3~10分钟，**QingCloud MySQL Plus**提供了强大的运维管理功能。
 
 ### 创建Redis Standalone for QingCloud
+
+**Redis Standalone on QingCloud**是青云官方出品的Redis服务，在**AppCenter**通过*搜索应用名称*或在应用分类中浏览*数据库与中间件*获得应用链接。
+
+![image](https://user-images.githubusercontent.com/3538629/46788098-0ba00a80-cd6c-11e8-9cf1-6a6bf5bf2b2e.png)
+
+点击“立即部署”，进入部署页面。
+
+![image](https://user-images.githubusercontent.com/3538629/46788231-443fe400-cd6c-11e8-8f99-44c7d98e2d7a.png)
+
+
+部署页面有很多选项，主要项目如下：
+
+| 项目 | 值 |
+| --- | --- |
+| 名称 | 自定义，比如 *cskefu.redis* |
+| 私有网络 | 选择之前创建好的VPC网络 |
+| 用户协议 | 点击 ✅ | 
+
+其它项目可使用默认，点击“提交”。然后，自动跳转到该应用详情页面。
+
+该服务部署过程大约2~5分钟，**Redis Standalone on QingCloud**提供了强大的运维管理功能。
+
+![image](https://user-images.githubusercontent.com/3538629/46788461-b6b0c400-cd6c-11e8-912a-dda9c5a4e220.png)
+
+通过**AppCenter管理**页面，查看已部署的应用的状态。
+
+
+![image](https://user-images.githubusercontent.com/3538629/46788568-f9729c00-cd6c-11e8-9c20-10489de1961f.png)
+
+
 
 ### 创建春松客服
 
