@@ -4,7 +4,7 @@
 
 # 春松客服上架青云AppCenter
 
-[春松客服](https://docs.chatopera.com/omni-channel-customer-support-system.html)在QingCloud中，以企业应用的形式存在，任何注册青云账号的企业/个人都可以使用，该应用以下简称**春松客服 on QingCloud**。
+[春松客服](https://docs.chatopera.com/omni-channel-customer-support-system.html)在QingCloud中，以企业应用的形式存在，任何注册青云账号的企业/个人都可以使用。
 
 特色功能：
 
@@ -16,12 +16,21 @@
 * 6）高可靠性：通过负载均衡器，多实例方便起停维护。
 * 7）监控/报警：HTTP请求响应时间，JVM使用情况，系统负载等指标随时查看，支持绑定为报警规则，增强服务水平。
 
-文档目录
+主要内容目录：
 
-[面向企业IT人员使用说明书](#面向企业it人员使用说明书)
-[]()
-[]()
-[]()
+[注册青云账号](#注册青云账号)
+[基本概念](#基本概念)
+[创建春松客服 on QingCloud的一般步骤](#创建春松客服-on-qingcloud的一般步骤)
+[创建VPC网络](#创建vpc网络)
+[创建负载均衡器](#创建负载均衡器)
+[创建MySQL Plus for QingCloud](#创建mysql-plus-for-qingcloud)
+[创建Redis Standalone for QingCloud](#创建redis-standalone-for-qingcloud)
+[创建春松客服](#创建春松客服)
+[](#)
+[](#)
+
+
+
 
 
 # 面向企业IT人员使用说明书 
@@ -32,14 +41,14 @@
 
 ## 部署“春松客服”
 
-**春松客服 on QingCloud** 应用在青云AppCenter中浏览[企业管理](https://console.qingcloud.com/pek3/apps/browse/)查看。
+**春松客服** 应用在青云AppCenter中浏览[企业管理](https://console.qingcloud.com/pek3/apps/browse/)查看。
 
 <img src="https://user-images.githubusercontent.com/3538629/46782869-852efd00-cd5a-11e8-98a0-540ea42ca177.png" width="800" />
 
 
 ### 基本概念
 
-**春松客服 on QingCloud** 的运行机制如下：
+**春松客服** 的运行机制如下：
 ![image](https://user-images.githubusercontent.com/3538629/46783676-c1179180-cd5d-11e8-8383-59a6c71034fe.png)
 
 
@@ -48,15 +57,15 @@
 | VPC网络 |  专属私有网络，[详情](https://www.qingcloud.com/products/vpc/) | 
 | 公网IP |  弹性的公网IP，[详情](https://www.qingcloud.com/products/eip/)|
 | 负载均衡器 | 即Load balancer，将网络请求分发到多个主机上， [详情](https://www.qingcloud.com/products/loadbalancer/)  | 
-| Tomcat | 春松客服基于J2EE架构开发，运行春松客服业务功能的计算节点，是通过部署 **春松客服 on QingCloud**提供的， [详情](http://tomcat.apache.org/) |
-| ElasticSearch |  运行春松客服业务功能的数据检索服务，是通过部署 **春松客服 on QingCloud**提供的，[详情](https://www.elastic.co/cn/) | 
+| Tomcat | 春松客服基于J2EE架构开发，运行春松客服业务功能的计算节点，是通过部署 **春松客服**提供的， [详情](http://tomcat.apache.org/) |
+| ElasticSearch |  运行春松客服业务功能的数据检索服务，是通过部署 **春松客服**提供的，[详情](https://www.elastic.co/cn/) | 
 | QingCloud MySQL Plus |  青云AppCenter应用，金融级强一致性、主从秒级切换、双引擎支持的 MySQL 集群，[详情](https://docs.qingcloud.com/product/database_cache/app_mysql_plus/) | 
 | Redis Standalone on QingCloud | 青云AppCenter应用，Redis 数据库，基于内存的高效键值存储数据库，[详情](https://appcenter.qingcloud.com/apps/app-zydumbxo/Redis%20Standalone%20on%20QingCloud)  | 
 | 各种客户端 | 网站，微信，小程序，APP等。春松客服提供Web网页客户端和基于WebSocket的API满足客服接入，同时支持SIP协议的电话接入。| 
 | 动态伸缩 | 调整计算/存储节点的规模 | 
 | 备份/恢复 |  在不停机情况下快速备份数据。或从指定备份恢复服务 |
 
-### 创建**春松客服 on QingCloud**的一般步骤
+### 创建**春松客服**的一般步骤
 
 部署服务的步骤如下：
 * 1）创建VPC网络
@@ -230,7 +239,7 @@ VPC网络为私有网络，借助青云提供的VPN文档，用户可以安装VP
 
 ## 监控/报警
 
-**春松客服 on QingCloud**支持强大的运维管理工具。
+**春松客服**支持强大的运维管理工具。
 
 ![image](https://user-images.githubusercontent.com/3538629/46789637-83236900-cd6f-11e8-89bd-63382772ea5e.png)
 
