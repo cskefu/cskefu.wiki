@@ -54,7 +54,12 @@
 
 [面向企业业务人员使用说明书](#面向企业业务人员使用说明书)
 
+[开源项目地址](#开源项目地址)
+
 [获得支持](#获得支持)
+
+<a href="https://github.com/chatopera/cosin/wiki/%E6%9C%8D%E5%8A%A1%E6%B0%B4%E5%B9%B3%E5%8D%8F%E8%AE%AE" target="_blank">服务水平协议</a>
+
 
 # 面向企业IT人员使用说明书 
 
