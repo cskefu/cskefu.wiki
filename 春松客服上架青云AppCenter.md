@@ -112,6 +112,36 @@
 
 ### 创建MySQL Plus for QingCloud
 
+**QingCloud MySQL Plus**是青云官方出品的MySQL服务，在**AppCenter**通过*搜索应用名称*或在应用分类中浏览*数据库与中间件*获得应用链接。
+
+![image](https://user-images.githubusercontent.com/3538629/46786669-240e2600-cd68-11e8-8636-7d6f8775377d.png)
+
+点击“QingCloud MySQL Plus”，进入应用详情页面。
+
+![image](https://user-images.githubusercontent.com/3538629/46786831-a1399b00-cd68-11e8-89a6-ae5f54e95db3.png)
+
+点击“立即部署”，进入部署页面。
+
+![image](https://user-images.githubusercontent.com/3538629/46786902-dd6cfb80-cd68-11e8-9476-4af1649e688f.png)
+
+部署页面有很多选项，主要项目如下：
+
+| 项目 | 值 |
+| --- | --- |
+| 集群名称 | 自定义，比如 *cskefu.mysql* |
+| 描述 | 自定义，可以为空 |
+| 版本 | 1.4.4-MySQL-5.7.20-18-NeonSAN | 
+| 私有网络 | 选择之前创建好的VPC网络 |
+| User | 访问MySQL服务的用户名 |
+| Password | 访问MySQL服务的密码 |
+| 用户协议 | 点击 ✅ | 
+
+其它项目可使用默认，点击“提交”。然后，自动跳转到该集群详情页面。
+
+![image](https://user-images.githubusercontent.com/3538629/46787298-d4305e80-cd69-11e8-89a1-0fb6031d645f.png)
+
+该服务部署过程大约3~10分钟，**QingCloud MySQL Plus**提供了强大的运维管理功能。
+
 ### 创建Redis Standalone for QingCloud
 
 ### 创建春松客服
