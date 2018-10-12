@@ -40,6 +40,8 @@
 
 [获得支持](#获得支持)
 
+[服务水平协议](https://github.com/chatopera/cosin/wiki/%E6%9C%8D%E5%8A%A1%E6%B0%B4%E5%B9%B3%E5%8D%8F%E8%AE%AE)
+
 # 青云AppCenter
 
 [AppCenter](https://appcenter.qingcloud.com/) 是一个**云计算环境中的应用交付与运营管理平台**，同时包含一整套用来开发云应用及云化已有应用的框架。让应用提供商和开发者可以从资源层管理的复杂性中脱离出来，从而更高效地开发、部署、运维及管理所提供的应用，让用户可以便捷地选择需要的应用来构建和管理自身的业务。
@@ -360,13 +362,15 @@ VPC网络为私有网络，借助青云提供的VPN文档，用户可以安装VP
 
 ## 动态伸缩
 
+在集群详情页面，点击“新增节点”，按照需求选择新增*ElasticSearch*或*Tomcat*节点，或在应用基本属性进入菜单，选择*扩容集群*。
+
 <p align="center">
   <b>扩容集群</b><br>
   <img src="https://user-images.githubusercontent.com/3538629/46791849-9127b880-cd74-11e8-8051-e95a118c0491.png" width="500">
 </p>
 
+增加一个节点大约需要5分钟。
 
-在集群详情页面，点击“新增节点”，按照需求选择新增*ElasticSearch*或*Tomcat*节点，或在应用基本属性进入菜单，选择*扩容集群*。
 删除节点时，勾选目标节点，点击“删除”。
 
 <p align="center">
@@ -374,6 +378,9 @@ VPC网络为私有网络，借助青云提供的VPN文档，用户可以安装VP
   <img src="https://user-images.githubusercontent.com/3538629/46791486-d7304c80-cd73-11e8-806e-5e982f48e44c.png" width="800">
 </p>
 
+删除一个节点大约需要5分钟。
+
+**【注意】动态伸缩会自动重启服务，造成服务间断，请在业务低峰时间段操作。**
 
 ## 备份与恢复
 
@@ -405,6 +412,7 @@ VPC网络为私有网络，借助青云提供的VPN文档，用户可以安装VP
   <img src="https://user-images.githubusercontent.com/3538629/46790939-8c620500-cd72-11e8-9420-40d05cd60a17.png" width="800">
 </p>
 
+**【注意】恢复备份会自动重启服务，造成服务间断，请在业务低峰时间段操作。**
 
 # 面向企业业务人员使用说明书
 
