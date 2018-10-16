@@ -14,7 +14,7 @@
 
 [创建VPC网络](#创建vpc网络)
 
-[创建公网IP](#创建公网IP)
+[创建公网IP](#创建公网ip)
 
 [创建负载均衡器](#创建负载均衡器)
 
@@ -481,7 +481,7 @@ VPC网络为私有网络，借助青云提供的VPN文档，用户可以安装VP
 
 <p align="center">
   <b>服务费</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46990738-5a1b2380-d135-11e8-9bda-de16026cd3c2.png" width="200">
+  <img src="https://user-images.githubusercontent.com/3538629/46990738-5a1b2380-d135-11e8-9bda-de16026cd3c2.png" width="800">
 </p>
 
 资源费可以通过青云的[价格计算器](https://www.qingcloud.com/pricing/#/MySQLPlus)预估消费，青云支持多种类型充值，获取发票。
