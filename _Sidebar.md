@@ -9,3 +9,5 @@
 [访客端测试](https://github.com/chatopera/cosin/wiki/%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%E8%AE%BF%E5%AE%A2%E7%AB%AF%E6%BC%94%E7%A4%BA)
 
 [服务水平协议&服务条款](https://github.com/chatopera/cosin/wiki/%E6%9C%8D%E5%8A%A1%E6%B0%B4%E5%B9%B3%E5%8D%8F%E8%AE%AE)
+
+[FAQ](https://github.com/chatopera/cosin/wiki/FAQ)
