@@ -73,6 +73,13 @@
 <a href="https://github.com/chatopera/cosin/wiki/%E6%9C%8D%E5%8A%A1%E6%B0%B4%E5%B9%B3%E5%8D%8F%E8%AE%AE" target="_blank">服务水平协议</a>
 
 
+# 版本更新记录
+
+| 版本 | 发布日期 | 支持功能 | 已知问题 |
+| --- | --- | --- | --- |
+| 3.9.0 [链接](https://appcenter.qingcloud.com/preview/app-zdh88kz7) | 2018.10.x | 账号管理，CRM模块，WebIM模块，坐席管理，客服配置，系统监控 | 未支持呼叫中心模块 |
+
+
 # 面向企业IT人员使用说明书 
 
 ## 注册青云账号
