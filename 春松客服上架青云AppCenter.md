@@ -6,6 +6,8 @@
 
 [春松客服 on QingCloud的特色功能](#春松客服上架青云appcenter)
 
+[版本更新记录](#版本更新记录)
+
 [注册青云账号](#注册青云账号)
 
 [基本概念](#基本概念)
@@ -497,7 +499,7 @@ VPC网络为私有网络，借助青云提供的VPN文档，用户可以安装VP
 
 <p align="center">
   <b>恢复备份</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46790939-8c620500-cd72-11e8-9420-40d05cd60a17.png" width="800">
+  <img src="https://user-images.githubusercontent.com/3538629/47265122-a01d2080-d555-11e8-9632-a8a91414bd7e.png" width="800">
 </p>
 
 **【注意】恢复备份会自动重启服务，造成服务间断，请在业务低峰时间段操作。**
