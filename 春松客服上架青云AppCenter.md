@@ -325,11 +325,10 @@
   <img src="https://user-images.githubusercontent.com/3538629/46789055-2e332300-cd6e-11e8-861a-a5a1762d6b4b.png" width="800">
 </p>
 
-
 点击“立即部署”，进入部署页面。
 <p align="center">
   <b>立即部署</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46788931-d8f71180-cd6d-11e8-8ada-93188df0cabb.png" width="600">
+  <img src="https://user-images.githubusercontent.com/3538629/47264930-6f87b780-d552-11e8-9814-9c809bf2f100.png" width="600">
 </p>
 
 部署页面有很多选项，主要项目如下：
