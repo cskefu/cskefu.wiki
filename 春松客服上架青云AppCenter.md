@@ -72,9 +72,6 @@
 
 7）监控/报警：HTTP请求响应时间，JVM使用情况，系统负载等指标随时查看，支持绑定为报警规则，增强服务水平。
 
-<a href="https://github.com/chatopera/cosin/wiki/%E6%9C%8D%E5%8A%A1%E6%B0%B4%E5%B9%B3%E5%8D%8F%E8%AE%AE" target="_blank">服务水平协议</a>
-
-
 # 版本更新记录
 
 | 版本 | 发布日期 | 支持功能 | 已知问题 |
