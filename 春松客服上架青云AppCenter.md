@@ -345,7 +345,7 @@
 
 <p align="center">
   <b>集群详情</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46789582-5f602300-cd6f-11e8-92e0-44f257ddd387.png" width="800">
+  <img src="https://user-images.githubusercontent.com/3538629/47265075-d4dca800-d554-11e8-92b9-ae514d584b26.png" width="800">
 </p>
 
 稍侯3~5分钟，状态更新为“*活跃*”，服务状态更新为“*正常*”，代表服务已经部署完成。
