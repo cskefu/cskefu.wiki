@@ -480,7 +480,7 @@ VPC网络为私有网络，借助青云提供的VPN文档，用户可以安装VP
 
 <p align="center">
   <b>创建春松客服备份</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46790792-4ad15a00-cd72-11e8-9e39-c591f4afac60.png" width="800">
+  <img src="https://user-images.githubusercontent.com/3538629/47265104-4a487880-d555-11e8-8ff8-93967dfd830e.png" width="800">
 </p>
 
 
