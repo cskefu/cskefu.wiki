@@ -71,3 +71,10 @@ https://github.com/chatopera/cosin/blob/develop/docker-compose.yml
 
 ## 21. 这个后台的电话功能是需要配置完才会有吗？工单系统怎么用？
 呼叫时要配合一个硬件设备，才能适应起来。工单目前不支持，除非你们愿意采购我们定制化开发服务，可以很快支持。开源版的按照现在的进度主要是优化机器人客服。
+
+## 22. 由于使用了netty-socketio，所以Web端、android、ios端都需要使用socketio的客户端吧，比如不能说Android直接写原生netty客户端 或者 web直接写websocket客户端去连服务器，对吧？
+socketio是对websocket进行封装，是websocket协议的一种实现，在客户端通过websocket连接应该是没问题的。这块我还没有试过，不过肯定能google到。
+
+## 23. 微信功能接进去了吗?
+现在还不支持微信公众号
+
