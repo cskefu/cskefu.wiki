@@ -1,0 +1,1 @@
+socketio是对websocket进行封装，是websocket协议的一种实现，在客户端通过websocket连接应该是没问题的。这块我还没有试过，不过肯定能google到。
