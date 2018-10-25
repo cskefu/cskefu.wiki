@@ -451,6 +451,8 @@ VPC网络为私有网络，借助青云提供的VPN文档，用户可以安装VP
 
 在集群详情页面，点击“新增节点”，按照需求选择新增*ElasticSearch*或*Tomcat*节点，或在应用基本属性进入菜单，选择*扩容集群*。
 
+**增加Tomcat节点可以增加坐席/访客连接的数量，ElasticSearch能增加联系人，客户，服务小结检索的速度。**
+
 <p align="center">
   <b>扩容集群</b><br>
   <img src="https://user-images.githubusercontent.com/3538629/46791849-9127b880-cd74-11e8-8051-e95a118c0491.png" width="500">
