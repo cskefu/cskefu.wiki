@@ -78,3 +78,19 @@ socketio是对websocket进行封装，是websocket协议的一种实现，在客
 ## 23. 微信功能接进去了吗?
 现在还不支持微信公众号
 
+## 24. 机器人自动回复模块在哪？？
+https://github.com/chatopera/cosin/wiki/%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AE%A2%E6%9C%8D
+机器人客服参考上面文档
+
+## 25. 多轮对话,看上去就是在编辑脚本,有对分支逻辑的支持吗?
+支持分支编辑，参考 https://github.com/chatopera/conversation-sampleapp 
+
+## 26. 多轮语言的编辑的 开源的也有么
+我们做的不开源
+
+## 27. 就是客服开源对吧
+对，多轮对话设计器免费，智能问答引擎会提供私有部署和SaaS服务，春松客服开源
+
+
+
+
