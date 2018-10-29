@@ -87,11 +87,11 @@
 
 ## 部署“春松客服”
 
-**春松客服** 应用在青云AppCenter中浏览[企业管理](https://console.qingcloud.com/pek3/apps/browse/)查看。
+**春松客服** 应用在青云AppCenter中浏览[企业管理](https://appcenter.qingcloud.com/search/category/enterprise)查看，[立即部署](https://appcenter.qingcloud.com/apps/app-zdh88kz7/%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D)。
 
 <p align="center">
   <b>春松客服 on QingCloud</b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/46782869-852efd00-cd5a-11e8-98a0-540ea42ca177.png" width="800">
+  <img src="https://user-images.githubusercontent.com/3538629/47641180-57daaf80-dba0-11e8-83be-6a2d00471dbc.png" width="800">
 </p>
 
 
