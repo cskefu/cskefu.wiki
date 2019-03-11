@@ -76,7 +76,11 @@
 
 | 版本 | 发布日期 | 支持功能 | 已知问题 |
 | --- | --- | --- | --- |
-| 3.9.0 [链接](https://appcenter.qingcloud.com/preview/app-zdh88kz7) | 2018.10.x | 账号管理，CRM模块，WebIM模块，坐席管理，客服配置，系统监控 | 未支持呼叫中心模块 |
+| 3.9.0 [链接](https://appcenter.qingcloud.com/preview/app-zdh88kz7) | 2018.10.x | 账号管理，CRM模块，WebIM模块，坐席管理，客服配置，系统监控 | 未支持呼叫中心模块（需要硬件与freeswitch服务的配合） |
+| 3.10.0 [链接](https://appcenter.qingcloud.com/preview/app-zdh88kz7) | 2018.12.x | 优化坐席端sockets连接，机器人客服支持动态菜单，机器人客服集成支持Chatopera开发者平台，修复网站渠道设计无法保存 | 未支持呼叫中心模块（需要硬件与freeswitch服务的配合） |
+
+
+
 
 
 # 面向企业IT人员使用说明书 
