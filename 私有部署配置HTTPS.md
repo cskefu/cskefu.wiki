@@ -44,3 +44,7 @@ ssl_ciphers HIGH:!aNULL:!MD5;
 执行 ```docker-compose restart``` 重启项目
 
 启动完成后，使用https地址访问测试。
+
+## 更多关于 HTTPS 部署的讨论
+参考 https://github.com/chatopera/cosin/issues/220
+
