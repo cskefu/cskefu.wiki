@@ -20,6 +20,10 @@
 
 [春松客服HTTPS部署](https://github.com/chatopera/cosin/wiki/%E7%A7%81%E6%9C%89%E9%83%A8%E7%BD%B2%E9%85%8D%E7%BD%AEHTTPS)
 
+
 [服务水平协议&服务条款](https://github.com/chatopera/cosin/wiki/%E6%9C%8D%E5%8A%A1%E6%B0%B4%E5%B9%B3%E5%8D%8F%E8%AE%AE)
+
+[开源社区活动支持](https://github.com/chatopera/cosin/wiki/%E5%BC%80%E6%BA%90%E7%A4%BE%E5%8C%BA%E6%B4%BB%E5%8A%A8%E6%94%AF%E6%8C%81)
+
 
 [FAQ](https://github.com/chatopera/cosin/wiki/FAQ)
