@@ -1,4 +1,4 @@
-# Editing 开源软件供应链点亮计划 暑期2020
+# 开源软件供应链点亮计划 暑期2020
 官网：https://isrc.iscas.ac.cn/summer2020
 
 / ISCAS & openEuler Community
