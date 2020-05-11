@@ -1,3 +1,13 @@
+# 目录
+- [开源软件供应链点亮计划 暑期2020](https://github.com/chatopera/cosin/wiki/Open-Source-Promotion-Plan---Summer-2020/_edit#%E5%BC%80%E6%BA%90%E8%BD%AF%E4%BB%B6%E4%BE%9B%E5%BA%94%E9%93%BE%E7%82%B9%E4%BA%AE%E8%AE%A1%E5%88%92-%E6%9A%91%E6%9C%9F2020)
+- [「春松客服」项目介绍](https://github.com/chatopera/cosin/wiki/Open-Source-Promotion-Plan---Summer-2020/_edit#%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%E9%A1%B9%E7%9B%AE%E4%BB%8B%E7%BB%8D)
+- [「春松客服」项目任务列表](https://github.com/chatopera/cosin/wiki/Open-Source-Promotion-Plan---Summer-2020/_edit#%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%E9%A1%B9%E7%9B%AE%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8)
+  - [任务一：春松客服发布到互联网](https://github.com/chatopera/cosin/wiki/Open-Source-Promotion-Plan---Summer-2020/_edit#%E4%BB%BB%E5%8A%A1%E4%B8%80%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%E5%8F%91%E5%B8%83%E5%88%B0%E4%BA%92%E8%81%94%E7%BD%91)
+  - [任务二：春松客服智能化](https://github.com/chatopera/cosin/wiki/Open-Source-Promotion-Plan---Summer-2020/_edit#%E4%BB%BB%E5%8A%A1%E4%BA%8C%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%E6%99%BA%E8%83%BD%E5%8C%96)
+  - [任务三：春松客服接入第三方渠道](https://github.com/chatopera/cosin/wiki/Open-Source-Promotion-Plan---Summer-2020/_edit#%E4%BB%BB%E5%8A%A1%E4%B8%89%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%E6%8E%A5%E5%85%A5%E7%AC%AC%E4%B8%89%E6%96%B9%E6%B8%A0%E9%81%93)
+
+---
+
 # 开源软件供应链点亮计划 暑期2020
 官网：https://isrc.iscas.ac.cn/summer2020
 
@@ -6,8 +16,20 @@ Open Source Promotion Plan - Summer 2020
 开源软件供应链点亮计划鼓励大家关注开源软件和开源社区，培养和发掘更多优秀的开发者。
 活动将在暑期进行，我们将与开源社区紧密合作，提供一对一的导师指导，邀技术大牛免费讲座。
 
+# 「春松客服」项目介绍
+1. 社区名称：春松客服
+2. 社区官方网址：https://github.com/chatopera/cosin
+3. 社区Logo文件：见附件
+4. 社区简短描述（30 字以内）：春松客服帮助企业快速而低成本的获得好用的智能客服系统。
+5. 社区成段描述：春松客服是 Chatopera 自主研发以及基于且增强其它开源软件的方式实现的，春松客服会不断增强客服系统的智能化，这包括利用自然语言处理、机器学习和语音识别等技术让客服工作更有效率、客服满意度更高、成本更低。
+6. 社区邮件列表（用于帮助学生了解社区，一般为开发者邮箱列表）：  N/A
+7. 社区官方公共联系邮箱：service@chatopera.com
+8. 社区 “暑期2020” 项目列表页面链接（可选，可在页面准备好后再告知）：
+9. 技术标签：企业聊天机器人、智能客服、心理咨询、智能问答、自然语言处理、人工智能、开源客服系统
+10. 专注领域：人工智能 聊天机器人
+
 # 「春松客服」项目任务列表
-## 任务一
+## 任务一：春松客服发布到互联网
 1. 项目标题：春松客服发布到互联网
 2. 项目描述：春松客服是 Chatopera 自主研发以及基于且增强其它开源软件的方式实现的，春松客服会不断增强客服系统的智能化，这包括利用自然语言处理、机器学习和语音识别等技术让客服工作更有效率、客服满意度更高、成本更低。
 3. 项目难度：低
@@ -28,7 +50,7 @@ Open Source Promotion Plan - Summer 2020
    - https://github.com/chatopera/cosin
 
 
-## 任务二
+## 任务二：春松客服智能化
 1. 项目标题：春松客服智能化
 2. 项目描述：春松客服是 Chatopera 自主研发以及基于且增强其它开源软件的方式实现的，春松客服会不断增强客服系统的智能化，这包括利用自然语言处理、机器学习和语音识别等技术让客服工作更有效率、客服满意度更高、成本更低。
 3. 项目难度：中
@@ -52,7 +74,7 @@ Open Source Promotion Plan - Summer 2020
    - http://docs.chatopera.com/
    - http://bot.chatopera.com/
 
-## 任务三
+## 任务三：春松客服接入第三方渠道
 1. 项目标题：春松客服接入第三方渠道
 2. 项目描述：春松客服是 Chatopera 自主研发以及基于且增强其它开源软件的方式实现的，春松客服会不断增强客服系统的智能化，这包括利用自然语言处理、机器学习和语音识别等技术让客服工作更有效率、客服满意度更高、成本更低。
 3. 项目难度：难
