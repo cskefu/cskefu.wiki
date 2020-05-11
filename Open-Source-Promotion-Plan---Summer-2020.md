@@ -45,6 +45,7 @@ Open Source Promotion Plan - Summer 2020
    - Docker、Docker-compose基本命令
    - Nginx/Caddy基本使用
    - https配置
+   - 多轮对话、知识库、意图识别
 9. 相关的开源软件仓库列表：
    - https://github.com/chatopera/cosin
    - https://github.com/chatopera/clause
@@ -67,6 +68,7 @@ Open Source Promotion Plan - Summer 2020
    - Docker、Docker-compose基本命令
    - Nginx/Caddy基本使用
    - https配置
+   - 微信公众号/企业微信/钉钉/微博/飞书等
 9. 相关的开源软件仓库列表：
    - https://github.com/chatopera/cosin
    - https://github.com/chatopera/clause
