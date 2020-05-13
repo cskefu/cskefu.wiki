@@ -12,10 +12,6 @@
 
 [访客端测试](https://github.com/chatopera/cosin/wiki/%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%E8%AE%BF%E5%AE%A2%E7%AB%AF%E6%BC%94%E7%A4%BA)
 
-[机器人客服](https://github.com/chatopera/cosin/wiki/%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AE%A2%E6%9C%8D)
-
-[春松客服HTTPS部署](https://github.com/chatopera/cosin/wiki/%E7%A7%81%E6%9C%89%E9%83%A8%E7%BD%B2%E9%85%8D%E7%BD%AEHTTPS)
-
 [开源社区活动支持](https://github.com/chatopera/cosin/wiki/%E5%BC%80%E6%BA%90%E7%A4%BE%E5%8C%BA%E6%B4%BB%E5%8A%A8%E6%94%AF%E6%8C%81)
 
 
