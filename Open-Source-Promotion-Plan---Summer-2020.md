@@ -1,6 +1,6 @@
 # 目录
 - [开源软件供应链点亮计划 暑期2020](https://github.com/chatopera/cosin/wiki/Open-Source-Promotion-Plan---Summer-2020/_edit#%E5%BC%80%E6%BA%90%E8%BD%AF%E4%BB%B6%E4%BE%9B%E5%BA%94%E9%93%BE%E7%82%B9%E4%BA%AE%E8%AE%A1%E5%88%92-%E6%9A%91%E6%9C%9F2020)
-- [春松客服项目任务列表](https://github.com/chatopera/cosin/wiki/Open-Source-Promotion-Plan---Summer-2020/_edit#%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%E9%A1%B9%E7%9B%AE%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8)
+- [春松客服项目列表](https://github.com/chatopera/cosin/wiki/Open-Source-Promotion-Plan---Summer-2020/_edit#%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%E9%A1%B9%E7%9B%AE%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8)
   - [项目一：基于春松客服开发机器人客服](https://github.com/chatopera/cosin/wiki/Open-Source-Promotion-Plan---Summer-2020#%E4%BB%BB%E5%8A%A1%E4%B8%80%E5%9F%BA%E4%BA%8E%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%E7%9A%84%E6%99%BA%E8%83%BD%E5%AE%A2%E6%9C%8D%E5%BC%80%E5%8F%91)
   - [项目二：春松客服的接口开发](https://github.com/chatopera/cosin/wiki/Open-Source-Promotion-Plan---Summer-2020#%E4%BB%BB%E5%8A%A1%E4%BA%8C%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%E7%9A%84%E6%8E%A5%E5%8F%A3%E5%BC%80%E5%8F%91)
   - [项目三：春松客服的插件开发](https://github.com/chatopera/cosin/wiki/Open-Source-Promotion-Plan---Summer-2020#%E4%BB%BB%E5%8A%A1%E4%B8%89%E6%98%A5%E6%9D%BE%E5%AE%A2%E6%9C%8D%E7%9A%84%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91)
@@ -15,7 +15,7 @@ Open Source Promotion Plan - Summer 2020
 开源软件供应链点亮计划鼓励大家关注开源软件和开源社区，培养和发掘更多优秀的开发者。
 活动将在暑期进行，我们将与开源社区紧密合作，提供一对一的导师指导，邀技术大牛免费讲座。
 
-# 春松客服项目任务列表
+# 春松客服项目列表
 ## 项目一：基于春松客服的智能客服开发
 1. 项目标题：基于春松客服的智能客服开发
 2. 项目描述：
