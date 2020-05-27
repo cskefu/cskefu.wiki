@@ -22,7 +22,7 @@ Open Source Promotion Plan - Summer 2020
 3. 社区Logo文件：https://github.com/chatopera/cosin
 4. 社区简短描述：`春松客服帮助企业快速而低成本的获得好用的智能客服系统。`
 5. 社区成段描述：`春松客服是 Chatopera 自主研发以及基于且增强其它开源软件的方式实现的，春松客服会不断增强客服系统的智能化，这包括利用自然语言处理、机器学习和语音识别等技术让客服工作更有效率、客服满意度更高、成本更低。`
-6. 社区邮件列表（用于帮助学生了解社区，一般为开发者邮箱列表）：`春松客服-暑假2020` 官方QQ群号:`794903604`（备注：`暑期2020`）
+6. 社区邮件列表（用于帮助学生了解社区，一般为开发者邮箱列表）：`春松客服-暑假2020` [官方钉钉群](https://qr.dingtalk.com/action/joingroup?code=v1,k1,p9+zED1cF8sa7C6yGc+DdfDMKGKOAhZimfKHZ41JxFY=&_dt_no_comment=1&origin=11)
 7. 社区官方公共联系邮箱：`info@chatopera.com`
 8. 社区 “暑期2020” 项目列表页面链接：https://github.com/chatopera/cosin/wiki/Open-Source-Promotion-Plan---Summer-2020
 9. 技术标签：`企业聊天机器人`、`智能客服`、`心理咨询`、`智能问答`、`自然语言处理`、`人工智能`、`开源客服系统`
