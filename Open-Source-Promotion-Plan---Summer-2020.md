@@ -124,3 +124,33 @@ Open Source Promotion Plan - Summer 2020
    - https://github.com/chatopera/clause
    - https://docs.chatopera.com/
    - https://bot.chatopera.com/
+
+## 项目四：Clause服务调优
+1. 项目标题：Clause服务调优
+2. 项目描述：
+   - 春松客服是集成的机器人底层服务是基于Chatopera自主研发并且开源的Chatopera Language Understanding Service，Chatopera 语义理解服务。Clause 是帮助企业快速而低成本的获得好用的语义理解服务的系统，让机器更理解人。Clause 是 Chatopera 团队自主研发及使用其他商业友好的开源软件的方式实现的，Clause 为实现企业聊天机器人提供强大的大脑，包括客服、智能问答和自动流程服务。Clause 利用深度学习，自然语言处理和搜索引擎技术，让机器更加理解人。
+   - Clause已经上线Chatopera机器人平台以及其他企业的企业生产环境。可以基于Clause搭建自己的智能问答机器人平台，也可以基于它再开发更多的功能。
+   - 作为本次暑假2020参与项目，请参与学生基于Clause搭建自己的智能问答机器人、为Clause调优，增加功能。
+3. 项目难度：难
+4. 项目社区导师：[王海良](https://github.com/Samurais)、[向宇](https://github.com/mukaiu)、[张凯](https://github.com/kylezhang)
+5. 导师联系方式：info@chatopera.com
+6. 合作导师联系方式（选填）
+7. 项目产出要求：
+   - 搭建其自己的智能问答机器人
+   - 对服务进行调优，要有调优前后的对比数据
+   - 结合当下机器人行业的发展，至少开发一个功能
+   - 发现Bugs并且Fixed，会有加分
+8. 项目技术要求：
+   - 基本的 Linux 命令
+   - Docker、Docker-compose基本命令
+   - Nginx/Caddy基本使用
+   - Https配置
+   - Mysql、Redis、Elasticsearch、Mongodb、RPC、
+   - Java、Spring Boot、Nodejs、Python、C++
+   - 了解问答机器人的相关概念，如：意图、词典、槽位等
+9.  相关的开源软件仓库与资料列表：
+   - https://github.com/chatopera/
+   - https://github.com/chatopera/cosin
+   - https://github.com/chatopera/clause
+   - https://docs.chatopera.com/
+   - https://bot.chatopera.com/
