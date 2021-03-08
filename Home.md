@@ -1,5 +1,5 @@
 # 春松客服文档
-
+<img src="https://static-public.chatopera.com/assets/images/cskefu/cskefu-yellow-bg.png" width="600">
 跳转到[文档中心](https://docs.chatopera.com/products/cskefu/index.html)查看春松客服文档。
 
 [https://docs.chatopera.com/products/cskefu/index.html](https://docs.chatopera.com/products/cskefu/index.html)
